@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Multi-Axial Analysis of Clinical Reasoning in Large Language Models"
+authors:
+  - family-names: Byun
+    given-names: Hyunjung
+  - family-names: Lee
+    given-names: Dahyoun
+  - family-names: Jung
+    given-names: Munyoung
+  - family-names: Jang
+    given-names: Beakcheol
+repository-code: "https://github.com/hjbyun25/llm-clinical-reasoning-eval"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Multi-Axial Analysis of Clinical Reasoning in Large Language Models: Inter-Verifier Disagreement and Its Implications for Automated Evaluation"
+  authors:
+    - family-names: Byun
+      given-names: Hyunjung
+    - family-names: Lee
+      given-names: Dahyoun
+    - family-names: Jung
+      given-names: Munyoung
+    - family-names: Jang
+      given-names: Beakcheol
+  journal: "Journal of Medical Systems"
+  volume: 50
+  start: "117"
+  year: 2026
+  doi: "10.1007/s10916-026-02440-y"
