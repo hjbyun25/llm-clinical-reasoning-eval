@@ -3,11 +3,10 @@
   Inter-Verifier Disagreement and Its Implications for Automated Evaluation
 </h1>
 
->
-> **Accepted manuscript (free):** [PDF](https://drive.google.com/file/d/1duCllcVg-L5nlG1phyYk5VDShTEJSzSd/view?usp=sharing)
-
 > **Paper:** *Multi-Axial Analysis of Clinical Reasoning in Large Language Models: Inter-Verifier Disagreement and Its Implications for Automated Evaluation.* Journal of Medical Systems 50, 117 (2026). [https://doi.org/10.1007/s10916-026-02440-y](https://doi.org/10.1007/s10916-026-02440-y)
-
+>
+> **Read free:** [Published version (SharedIt)](https://rdcu.be/pXBtXUvcjwQa) · [Accepted manuscript (PDF)](https://drive.google.com/file/d/1duCllcVg-L5nlG1phyYk5VDShTEJSzSd/view?usp=sharing)
+> 
 ## Key findings
 
 - **LLM judges disagree.** Three frontier LLM verifiers judging whether a model's reasoning supports its diagnosis disagreed on **62–74% of cases** (Fleiss' κ ≤ 0.223).
