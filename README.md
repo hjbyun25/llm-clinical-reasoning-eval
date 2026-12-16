@@ -1,3 +1,8 @@
+<h1 align="center">
+  Multi-Axial Analysis of Clinical Reasoning in Large Language Models:<br>
+  Inter-Verifier Disagreement and Its Implications for Automated Evaluation
+</h1>
+
 > **Paper:** *Multi-Axial Analysis of Clinical Reasoning in Large Language Models: Inter-Verifier Disagreement and Its Implications for Automated Evaluation.* Journal of Medical Systems 50, 117 (2026). [https://doi.org/10.1007/s10916-026-02440-y](https://doi.org/10.1007/s10916-026-02440-y)
 
 ## Key findings
@@ -13,11 +18,7 @@ Code to evaluate LLM-generated clinical reasoning on 1,000 MIMIC-IV inpatient ca
 1. Medical concept grounding
 2. Semantic similarity to reference diagnoses
 3. Semantic uncertainty
-4. Evidence–conclusion coherence (judged by multiple LLM verifiers)<h1 align="center">
-  Multi-Axial Analysis of Clinical Reasoning in Large Language Models:<br>
-  Inter-Verifier Disagreement and Its Implications for Automated Evaluation
-</h1>
-
+4. Evidence–conclusion coherence (judged by multiple LLM verifiers)
 ## Structure
 
 ```
