@@ -1,4 +1,19 @@
-<h1 align="center">
+> **Paper:** *Multi-Axial Analysis of Clinical Reasoning in Large Language Models: Inter-Verifier Disagreement and Its Implications for Automated Evaluation.* Journal of Medical Systems 50, 117 (2026). [https://doi.org/10.1007/s10916-026-02440-y](https://doi.org/10.1007/s10916-026-02440-y)
+
+## Key findings
+
+- **LLM judges disagree.** Three frontier LLM verifiers judging whether a model's reasoning supports its diagnosis disagreed on **62–74% of cases** (Fleiss' κ ≤ 0.223).
+- **Accuracy is not enough.** Diagnoses that look correct can rest on reasoning that does not support them, a failure that answer-level metrics miss.
+- **A practical auditing rule.** Auto-approve when all verifiers agree the reasoning is supported, auto-reject when all agree it is not, and send every disagreement to a human expert.
+
+## What this repository contains
+
+Code to evaluate LLM-generated clinical reasoning on 1,000 MIMIC-IV inpatient cases along four axes:
+
+1. Medical concept grounding
+2. Semantic similarity to reference diagnoses
+3. Semantic uncertainty
+4. Evidence–conclusion coherence (judged by multiple LLM verifiers)<h1 align="center">
   Multi-Axial Analysis of Clinical Reasoning in Large Language Models:<br>
   Inter-Verifier Disagreement and Its Implications for Automated Evaluation
 </h1>
